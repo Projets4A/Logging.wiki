@@ -1,5 +1,6 @@
 ### Présentation
-**Projet de 4A - ESIEA :**
+
+**Projet de 4A - ESIEA**
 **Module :** Architecture logiciel
 **Enseignant :** Nicolas André
 
