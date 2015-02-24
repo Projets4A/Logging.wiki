@@ -1,4 +1,4 @@
-### Présentation
+## Présentation
 
 **Projet 4A - ESIEA**
  - **Module :** Architecture logiciel
