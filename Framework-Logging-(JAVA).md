@@ -1,8 +1,8 @@
 ### Présentation
 
 **Projet de 4A - ESIEA**
-**Module :** Architecture logiciel
-**Enseignant :** Nicolas André
+ - **Module :** Architecture logiciel
+ - **Enseignant :** Nicolas André
 
 **Equipes :**
 - Souhil ARAB (4A CFA)
