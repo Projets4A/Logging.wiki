@@ -1,1 +1,2 @@
-Welcome to the Logging wiki!
+Welcome to the Logging framework wiki !
+
