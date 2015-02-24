@@ -1,6 +1,5 @@
-# Welcome to the Logging wiki !
+# Framework Logging (JAVA) - Documentation
 
-# Framework Logging (JAVA)
+Projet 4A ESIEA - Architecture logiciel
 
-## Projet 4A - Architecture logiciel
 
