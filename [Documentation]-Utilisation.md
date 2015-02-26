@@ -56,3 +56,14 @@ public class Test {
 14. #logger.level = INFO
 15. #logger.level = ERROR
 ```
+
+3) Configurez le formateur des messages du logger
+Le formateur ci-dessous est un formateur par défaut qui utilise le pattern -> "DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
+```java
+logger.formatter = Formatter
+```
+Vous avez aussi la possibilité de configurer votre propre pattern comme ci-dessous
+```java
+logger.formatter = Formatter, DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]
+```
+Regardez la partie "3. Personnaliser son formateur" pour avoir plus d'informations sur la conception de son propre pattern.
