@@ -6,7 +6,7 @@
 
 ## 1.1. Configuration à travers votre code source
 
-1) D'abord assurez-vous d'avoir, dans le fichier "**logging.properties**", la configuration comme ci-dessous
+**1)** D'abord assurez-vous d'avoir, dans le fichier "**logging.properties**", la configuration comme ci-dessous
 
 ```java
 [...]
@@ -16,7 +16,7 @@
 [...]
 ```
 
-2) Maintenant, vous pouvez commencer à configurer votre instance de Logger et la tester comme sur l'exemple ci-après : 
+**2)** Maintenant, vous pouvez commencer à configurer votre instance de Logger et la tester comme sur l'exemple ci-après : 
 
 ```java
 import fr.esiea.logging.FileHandler;
@@ -50,7 +50,7 @@ public class Test {
 
 ## 1.2. Configuration à travers le fichier de configuration "logging.properties"
 
-1) D'abord assurez-vous d'avoir, dans le fichier "**logging.properties**", la configuration comme ci-dessous
+**1)** D'abord assurez-vous d'avoir, dans le fichier "**logging.properties**", la configuration comme ci-dessous
 
 ```java
 [...]
@@ -60,7 +60,7 @@ public class Test {
 [...]
 ```
 
-2) Configurez dans ce fichier le niveau de la génération des messages du logger.
+**2)** Configurez dans ce fichier le niveau de la génération des messages du logger.
 
 **ATTENTION** : Ici entre la ligne 13 et 14 vous ne devez avoir qu'une ligne décommentée, selon le niveau que vous souhaitez configurer pour votre logger.
 
@@ -70,7 +70,7 @@ public class Test {
 15. #logger.level = ERROR
 ```
 
-3) Configurez le formateur des messages du logger
+**3)** Configurez le formateur des messages du logger
 
 Le formateur ci-dessous est un formateur par défaut qui utilise le pattern -> "DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
 
@@ -86,13 +86,13 @@ logger.formatter = Formatter, DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEV
 
 _Regardez la partie "2. Personnaliser son formateur" pour avoir plus d'informations sur la conception de votre propre pattern._
 
-4) Renseignez le nombre de cibles de votre logger comme ci-dessous (ici, par exemple, on va crée 3 cibles différentes)
+**4)** Renseignez le nombre de cibles de votre logger comme ci-dessous (ici, par exemple, on va crée 3 cibles différentes)
 
 ```java
 logger.handlers.count = 3
 ```
 
-5) Configuration des cibles de sorties de votre logger (ici, par exemple, on va crée 3 cibles différentes)
+**5)** Configuration des cibles de sorties de votre logger (ici, par exemple, on va crée 3 cibles différentes)
 
 **ATTENTION** : Nommez les cibles dans l'ordre croissant en partant de 1 (comme ci-dessous)
 
@@ -102,7 +102,7 @@ logger.handler2 = FileHandler, C:\\Users\\admin\\Desktop\\LoggingTest\\logFile.l
 logger.handler3 = RotatingFileHandler, C:\\Users\\admin\\Desktop\\LoggingTest\\logRotatingFile.log, 512
 ```
 
-6) Maintenant, vous pouvez commencer à initialiser votre instance de Logger et la tester comme sur l'exemple ci-après : 
+**6)** Maintenant, vous pouvez commencer à initialiser votre instance de Logger et la tester comme sur l'exemple ci-après : 
 
 ```java
 import fr.esiea.logging.Logger;
@@ -126,7 +126,7 @@ public class Test {
 # 2. Personnaliser son formateur
 
 La classe Formatter possède 2 constructeurs : 
-- Un constructeur par défaut avec lequel vous n'avez aucune main pour configurer le pattern (pattern par défaut est utilisé)
+- Un constructeur par défaut avec lequel vous n'avez aucune main pour configurer le pattern (un pattern par défaut est utilisé)
 - Un constructeur avec lequel vous pouvez lui donné en paramètre un pattern personnalisé
 
 Voici les attributs qui peuvent être utilisés dans votre pattern : 
