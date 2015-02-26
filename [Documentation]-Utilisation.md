@@ -146,11 +146,9 @@ Voici les attributs qui peuvent être utilisés dans votre pattern :
 Voici plusieurs exemples pour configurer votre formateur aussi bien à travers votre code source qu'à travers votre fichier de configuration : 
 
 ```java
-logger.setFormatter(new Formatter());
+"DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
 
-logger.setFormatter(new Formatter("DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"));
+"[LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
 
-logger.setFormatter(new Formatter("[LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"));
-
-logger.setFormatter(new Formatter("%(acstime)% - %(loggerName)% - %(levelNum)% - %(levelName)% - %(message)%"));
+"%(acstime)% - %(loggerName)% - %(levelNum)% - %(levelName)% - %(message)%"
 ```
