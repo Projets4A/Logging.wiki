@@ -1,1 +1,1 @@
-**Procédure d'utilisation du framework de Logging**
+Le Framework de logging vous offre 2 moyens de configurer votre instance de Logger. Soit à travers votre code source ou bien à travers le fichier de configuration 'logging.properties'.
