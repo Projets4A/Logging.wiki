@@ -1,1 +1,18 @@
-**Procédure d'installation**
+**Vous devez absolument compléter les 2 étapes qui vont suivre pour que le Framework de logging fonctionne parfaitement.**
+
+# 1. Etape 1 : Installation du *.jar
+
+**Pré-requis** : Une version assez récente de l'IDE **Eclipse**
+
+- Téléchargez le fichier "**Framework_logging_v1.0.jar**" ici -> https://github.com/Projets4A/Logging/releases/
+- Ouvrir votre projet personnel avec l'IDE Eclipse
+- Cliquez droit sur votre projet puis cliquez sur "Properties"
+- Dans la nouvelle fenêtre qui vient d'apparaître, cliquez sur "Java Build Path" puis cliquez sur l'onglet "Librairies"
+- Cliquez sur "Add External JARs" puis choisissez le fichier "**Framework_logging_v1.0.jar**" que vous avez téléchargé en tout premier
+- Cliquez sur OK
+**Résultat attendu** : A la racine de votre projet vous devez avoir "Referenced Librairies/Framework_logging_v1.0.jar"
+
+# 2. Etape 2 : Installation du fichier "logging.properties"
+
+- Téléchargez le fichier "**logging.properties**" ici -> https://github.com/Projets4A/Logging/releases/
+- Placez le fichier téléchargé dans votre projet
