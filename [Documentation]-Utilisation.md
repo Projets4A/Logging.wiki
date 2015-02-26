@@ -132,12 +132,25 @@ La classe Formatter possède 2 constructeurs :
 Voici les attributs qui peuvent être utilisés dans votre pattern : 
 
 ```java
------------------------------------------------------------------------------------------------------------
-Attribute name | Format         | Description
------------------------------------------------------------------------------------------------------------
-acstime        | %(acstime)%    | Date à laquelle le log est crée. Cette date peut être lue par un humain.
-loggerName     | %(loggerName)% | Nom du logger. Permet d identifier le logger.
-levelNum       | %(levelNum)%   | Numéro du niveau de log du message.
-levelName      | %(levelName)%  | Nom du niveau de log du message.
-message        | %(message)%    | Le message de log.
+-------------------------------------------------------------------------------------------------------------
+| Attribute name | Format         | Description                                                             |
+-------------------------------------------------------------------------------------------------------------
+| acstime        | %(acstime)%    | Date à laquelle le log est crée. Cette date peut être lue par un humain.|
+| loggerName     | %(loggerName)% | Nom du logger. Permet d identifier le logger.                           |
+| levelNum       | %(levelNum)%   | Numéro du niveau de log du message.                                     |
+| levelName      | %(levelName)%  | Nom du niveau de log du message.                                        |
+| message        | %(message)%    | Le message de log.                                                      |
+-------------------------------------------------------------------------------------------------------------
+```
+
+Voici plusieurs exemples pour configurer votre formateur aussi bien à travers votre code source qu'à travers votre fichier de configuration : 
+
+```java
+logger.setFormatter(new Formatter());
+
+logger.setFormatter(new Formatter("DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"));
+
+logger.setFormatter(new Formatter("[LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"));
+
+logger.setFormatter(new Formatter("%(acstime)% - %(loggerName)% - %(levelNum)% - %(levelName)% - %(message)%"));
 ```
