@@ -1,6 +1,6 @@
 # Wiki Framework de logging
 
-Bienvenue sur le wiki du framework de logging !
+Bienvenue sur le wiki du Framework de logging !
 
 Ce que vous trouverez sur ce wiki : 
 - Une brève présentation autour du framework
