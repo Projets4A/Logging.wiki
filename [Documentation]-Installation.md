@@ -10,6 +10,7 @@
 - Dans la nouvelle fenêtre qui vient d'apparaître, cliquez sur "Java Build Path" puis cliquez sur l'onglet "Librairies"
 - Cliquez sur "Add External JARs" puis choisissez le fichier "**Framework_logging_v1.0.jar**" que vous avez téléchargé en tout premier
 - Cliquez sur OK
+
 **Résultat attendu** : A la racine de votre projet vous devez avoir "Referenced Librairies/Framework_logging_v1.0.jar"
 
 # 2. Etape 2 : Installation du fichier "logging.properties"
