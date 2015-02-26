@@ -19,6 +19,6 @@
 - Placez le fichier téléchargé dans votre projet
 
 
-_Voilà ! Vous avez terminé l'installation du Framework dans votre projet..._
+Voilà ! Vous avez terminé l'installation du Framework dans votre projet... Bravo ;)
 
 _Maintenant vous pouvez regarder comment l'utiliser ici : https://github.com/Projets4A/Logging/wiki/%5BDocumentation%5D-Utilisation_
