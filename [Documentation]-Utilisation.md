@@ -80,5 +80,20 @@ Vous avez aussi la possibilité de configurer votre propre pattern comme ci-dess
 logger.formatter = Formatter, DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]
 ```
 
-Regardez la partie "3. Personnaliser son formateur" pour avoir plus d'informations sur la conception de son propre pattern.
+_Regardez la partie "3. Personnaliser son formateur" pour avoir plus d'informations sur la conception de son propre pattern._
 
+4) Renseignez le nombre de cibles de votre logger comme ci-dessous (ici, par exemple, on va crée 3 cibles différentes)
+
+```java
+logger.handlers.count = 3
+```
+
+5) Configuration des cibles de sorties de votre logger (ici, par exemple, on va crée 3 cibles différentes)
+
+**ATTENTION** : Nommez les cibles dans l'ordre croissant en partant de 1 (comme ci-dessous)
+
+```java
+logger.handler1 = StreamHandler
+logger.handler2 = FileHandler, C:\\Users\\admin\\Desktop\\LoggingTest\\logFile.log
+logger.handler3 = RotatingFileHandler, C:\\Users\\admin\\Desktop\\LoggingTest\\logRotatingFile.log, 512
+```
