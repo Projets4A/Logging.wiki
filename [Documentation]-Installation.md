@@ -4,7 +4,7 @@
 
 **Pré-requis** : Une version assez récente de l'IDE **Eclipse**
 
-- Téléchargez le fichier "**Framework_logging_v1.0.jar**" ici -> https://github.com/Projets4A/Logging/releases/
+- Téléchargez le fichier "**Framework_logging_v1.0.jar**" ici : https://github.com/Projets4A/Logging/releases/
 - Ouvrir votre projet personnel avec l'IDE Eclipse
 - Cliquez droit sur votre projet puis cliquez sur "Properties"
 - Dans la nouvelle fenêtre qui vient d'apparaître, cliquez sur "Java Build Path" puis cliquez sur l'onglet "Librairies"
@@ -14,5 +14,5 @@
 
 # 2. Etape 2 : Installation du fichier "logging.properties"
 
-- Téléchargez le fichier "**logging.properties**" ici -> https://github.com/Projets4A/Logging/releases/
+- Téléchargez le fichier "**logging.properties**" ici : https://github.com/Projets4A/Logging/releases/
 - Placez le fichier téléchargé dans votre projet
