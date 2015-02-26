@@ -34,7 +34,8 @@ public class Test {
 		Logger logger = new Logger(Test.class);
 		//Configuration du logger à travers le code source
 		logger.setLevel(Level.DEBUG);
-		logger.setFormatter(new Formatter());
+		//logger.setFormatter(new Formatter());
+		logger.setFormatter(new Formatter("%(acstime)% - %(loggerName)% - %(levelNum)% - %(levelName)% - %(message)%"));
 		logger.addHandler(new StreamHandler());
 		logger.addHandler(new FileHandler("C:\\Users\\admin\\Desktop\\LoggingTest\\logFile.log"));
 		logger.addHandler(new RotatingFileHandler("C:\\Users\\admin\\Desktop\\LoggingTest\\logRotatingFile.log", 512));
@@ -150,5 +151,5 @@ Voici plusieurs exemples pour configurer votre formateur aussi bien à travers v
 
 "[LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
 
-"%(acstime)% - %(loggerName)% - %(levelNum)% - %(levelName)% - %(message)%"
+"%(acstime)% - %(loggerName)% - %(levelName)% - %(message)%"
 ```
