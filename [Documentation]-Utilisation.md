@@ -136,7 +136,7 @@ Voici les attributs qui peuvent être utilisés dans votre pattern :
 Attribute name | Format         | Description
 -----------------------------------------------------------------------------------------------------------
 acstime        | %(acstime)%    | Date à laquelle le log est crée. Cette date peut être lue par un humain.
-loggerName     | %(loggerName)% | Nom du logger. Permet d'identifier le logger.
+loggerName     | %(loggerName)% | Nom du logger. Permet d identifier le logger.
 levelNum       | %(levelNum)%   | Numéro du niveau de log du message.
 levelName      | %(levelName)%  | Nom du niveau de log du message.
 message        | %(message)%    | Le message de log.
