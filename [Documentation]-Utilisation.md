@@ -48,3 +48,11 @@ public class Test {
 10. logger.priority = conf
 [...]
 ```
+
+2) Configurez dans ce fichier le niveau de la génération des messages du logger.
+**ATTENTION** : Ici entre la ligne 13 et 14 vous ne devez avoir qu'une ligne décommentée, selon le niveau que vous souhaitez configurer pour votre logger.
+```java
+13. logger.level = DEBUG
+14. #logger.level = INFO
+15. #logger.level = ERROR
+```
