@@ -1,4 +1,41 @@
 **Le Framework de logging vous offre 2 moyens de configurer votre instance de Logger :**
 - **Soit directement à travers votre code source**
-- **Soit à travers le fichier de configuration 'logging.properties' que vous pouvez configurer selon vos besoins**
+- **Soit à travers le fichier de configuration "logging.properties" que vous pouvez configurer selon vos besoins**
 
+# 1. Configuration de votre instance de Logger
+## 1.1. Configuration à travers votre code source
+1) D'abord assurez-vous d'avoir, dans le fichier "**logging.properties**", la configuration comme ci-dessous
+```java
+[...]
+ 8. logger.priority = code
+[...]
+10. #logger.priority = conf
+[...]
+```
+
+2) Maintenant, vous pouvez commencer à configurer votre instance de Logger comme sur l'exemple ci-après : 
+```java
+import fr.esiea.logging.FileHandler;
+import fr.esiea.logging.Formatter;
+import fr.esiea.logging.Level;
+import fr.esiea.logging.Logger;
+import fr.esiea.logging.RotatingFileHandler;
+import fr.esiea.logging.StreamHandler;
+
+
+public class Test {
+
+	public static void main(String[] args) {
+		Logger logger = new Logger(Test.class);
+		logger.setLevel(Level.DEBUG);
+		logger.setFormatter(new Formatter());
+		logger.addHandler(new StreamHandler());
+		logger.addHandler(new FileHandler("C:\\Users\\admin\\Desktop\\LoggingTest\\logFile.log"));
+		logger.addHandler(new RotatingFileHandler("C:\\Users\\admin\\Desktop\\LoggingTest\\logRotatingFile.log", 512));
+		logger.debug("Test log ESIEA : DEBUG");
+		logger.info("Test log ESIEA : INFO");
+		logger.error("Test log ESIEA : ERROR");
+	}
+
+}
+```
