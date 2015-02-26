@@ -3,8 +3,11 @@
 - **Soit à travers le fichier de configuration "logging.properties" que vous pouvez configurer selon vos besoins**
 
 # 1. Configuration de votre instance de Logger
+
 ## 1.1. Configuration à travers votre code source
+
 1) D'abord assurez-vous d'avoir, dans le fichier "**logging.properties**", la configuration comme ci-dessous
+
 ```java
 [...]
  8. logger.priority = code
@@ -14,6 +17,7 @@
 ```
 
 2) Maintenant, vous pouvez commencer à configurer votre instance de Logger comme sur l'exemple ci-après : 
+
 ```java
 import fr.esiea.logging.FileHandler;
 import fr.esiea.logging.Formatter;
@@ -39,8 +43,11 @@ public class Test {
 
 }
 ```
+
 ## 1.2. Configuration à travers le fichier de configuration "logging.properties"
+
 1) D'abord assurez-vous d'avoir, dans le fichier "**logging.properties**", la configuration comme ci-dessous
+
 ```java
 [...]
  8. #logger.priority = code
@@ -50,7 +57,9 @@ public class Test {
 ```
 
 2) Configurez dans ce fichier le niveau de la génération des messages du logger.
+
 **ATTENTION** : Ici entre la ligne 13 et 14 vous ne devez avoir qu'une ligne décommentée, selon le niveau que vous souhaitez configurer pour votre logger.
+
 ```java
 13. logger.level = DEBUG
 14. #logger.level = INFO
@@ -58,12 +67,18 @@ public class Test {
 ```
 
 3) Configurez le formateur des messages du logger
+
 Le formateur ci-dessous est un formateur par défaut qui utilise le pattern -> "DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
+
 ```java
 logger.formatter = Formatter
 ```
+
 Vous avez aussi la possibilité de configurer votre propre pattern comme ci-dessous
+
 ```java
 logger.formatter = Formatter, DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]
 ```
+
 Regardez la partie "3. Personnaliser son formateur" pour avoir plus d'informations sur la conception de son propre pattern.
+
