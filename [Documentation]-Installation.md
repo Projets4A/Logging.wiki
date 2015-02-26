@@ -20,4 +20,4 @@
 
 Voilà ! Vous avez terminé l'installation du Framework dans votre projet...
 
-Maintenant vous pouvez regarder comment l'utiliser ici : 
+Maintenant vous pouvez regarder comment l'utiliser ici : https://github.com/Projets4A/Logging/wiki/%5BDocumentation%5D-Utilisation
