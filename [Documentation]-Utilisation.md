@@ -80,7 +80,7 @@ Vous avez aussi la possibilité de configurer votre propre pattern comme ci-dess
 logger.formatter = Formatter, DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]
 ```
 
-_Regardez la partie "3. Personnaliser son formateur" pour avoir plus d'informations sur la conception de son propre pattern._
+_Regardez la partie "3. Personnaliser son formateur" pour avoir plus d'informations sur la conception de votre propre pattern._
 
 4) Renseignez le nombre de cibles de votre logger comme ci-dessous (ici, par exemple, on va crée 3 cibles différentes)
 
