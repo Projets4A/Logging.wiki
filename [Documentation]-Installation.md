@@ -2,7 +2,7 @@
 
 # 1. Etape 1 : Installation du *.jar
 
-**Pré-requis** : Une version assez récente de l'IDE **Eclipse**
+**Pré-requis** : Une version assez récente de l'IDE **Eclipse**.
 
 - Téléchargez le fichier "**Framework_logging_v1.0.jar**" ici : https://github.com/Projets4A/Logging/releases/
 - Ouvrir votre projet personnel avec l'IDE Eclipse
