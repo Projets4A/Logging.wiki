@@ -84,7 +84,7 @@ Vous avez aussi la possibilité de configurer votre propre pattern comme ci-dess
 logger.formatter = Formatter, DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]
 ```
 
-_Regardez la partie "3. Personnaliser son formateur" pour avoir plus d'informations sur la conception de votre propre pattern._
+_Regardez la partie "2. Personnaliser son formateur" pour avoir plus d'informations sur la conception de votre propre pattern._
 
 4) Renseignez le nombre de cibles de votre logger comme ci-dessous (ici, par exemple, on va crée 3 cibles différentes)
 
@@ -121,4 +121,23 @@ public class Test {
 	}
 
 }
+```
+
+# 2. Personnaliser son formateur
+
+La classe Formatter possède 2 constructeurs : 
+- Un constructeur par défaut avec lequel vous n'avez aucune main pour configurer le pattern (pattern par défaut est utilisé)
+- Un constructeur avec lequel vous pouvez lui donné en paramètre un pattern personnalisé
+
+Voici les attributs qui peuvent être utilisés dans votre pattern : 
+
+```java
+-----------------------------------------------------------------------------------------------------------
+Attribute name | Format         | Description
+-----------------------------------------------------------------------------------------------------------
+acstime        | %(acstime)%    | Date à laquelle le log est crée. Cette date peut être lue par un humain.
+loggerName     | %(loggerName)% | Nom du logger. Permet d'identifier le logger.
+levelNum       | %(levelNum)%   | Numéro du niveau de log du message.
+levelName      | %(levelName)%  | Nom du niveau de log du message.
+message        | %(message)%    | Le message de log.
 ```
