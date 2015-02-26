@@ -39,3 +39,12 @@ public class Test {
 
 }
 ```
+## 1.2. Configuration à travers le fichier de configuration "logging.properties"
+1) D'abord assurez-vous d'avoir, dans le fichier "**logging.properties**", la configuration comme ci-dessous
+```java
+[...]
+ 8. #logger.priority = code
+[...]
+10. logger.priority = conf
+[...]
+```
