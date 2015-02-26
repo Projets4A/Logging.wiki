@@ -16,7 +16,7 @@
 [...]
 ```
 
-2) Maintenant, vous pouvez commencer à configurer votre instance de Logger comme sur l'exemple ci-après : 
+2) Maintenant, vous pouvez commencer à configurer votre instance de Logger et la tester comme sur l'exemple ci-après : 
 
 ```java
 import fr.esiea.logging.FileHandler;
@@ -30,12 +30,16 @@ import fr.esiea.logging.StreamHandler;
 public class Test {
 
 	public static void main(String[] args) {
+		//Instance du Logger
 		Logger logger = new Logger(Test.class);
+		//Configuration du logger à travers le code source
 		logger.setLevel(Level.DEBUG);
 		logger.setFormatter(new Formatter());
 		logger.addHandler(new StreamHandler());
 		logger.addHandler(new FileHandler("C:\\Users\\admin\\Desktop\\LoggingTest\\logFile.log"));
 		logger.addHandler(new RotatingFileHandler("C:\\Users\\admin\\Desktop\\LoggingTest\\logRotatingFile.log", 512));
+		
+		//Test du logger
 		logger.debug("Test log ESIEA : DEBUG");
 		logger.info("Test log ESIEA : INFO");
 		logger.error("Test log ESIEA : ERROR");
@@ -96,4 +100,25 @@ logger.handlers.count = 3
 logger.handler1 = StreamHandler
 logger.handler2 = FileHandler, C:\\Users\\admin\\Desktop\\LoggingTest\\logFile.log
 logger.handler3 = RotatingFileHandler, C:\\Users\\admin\\Desktop\\LoggingTest\\logRotatingFile.log, 512
+```
+
+6) Maintenant, vous pouvez commencer à initialiser votre instance de Logger et la tester comme sur l'exemple ci-après : 
+
+```java
+import fr.esiea.logging.Logger;
+
+
+public class Test {
+
+	public static void main(String[] args) {
+		//Instance du Logger
+		Logger logger = new Logger(Test.class);
+		
+		//Test du logger
+		logger.debug("Test log ESIEA : DEBUG");
+		logger.info("Test log ESIEA : INFO");
+		logger.error("Test log ESIEA : ERROR");
+	}
+
+}
 ```
