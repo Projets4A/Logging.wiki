@@ -23,6 +23,7 @@ import fr.esiea.logging.FileHandler;
 import fr.esiea.logging.Formatter;
 import fr.esiea.logging.Level;
 import fr.esiea.logging.Logger;
+import fr.esiea.logging.LoggerFactory;
 import fr.esiea.logging.RotatingFileHandler;
 import fr.esiea.logging.StreamHandler;
 
@@ -107,6 +108,7 @@ logger.handler3 = RotatingFileHandler, C:\\Users\\admin\\Desktop\\LoggingTest\\l
 
 ```java
 import fr.esiea.logging.Logger;
+import fr.esiea.logging.LoggerFactory;
 
 
 public class Test {
