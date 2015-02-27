@@ -6,7 +6,7 @@ Voici le diagramme de classe du Framework de logging :
 
 ![Diagramme de classe](https://github.com/Projets4A/Images/blob/master/Images/classDiagr.png)
 
-_(Diagramme de classe généré avec l'outil ObjectAid)_
+_(Diagramme de classe généré avec l'outil ObjectAid UML)_
 
 # 2. Diagrammes de séquences
 
