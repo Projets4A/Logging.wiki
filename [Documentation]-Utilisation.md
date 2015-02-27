@@ -1,4 +1,4 @@
-**Le Framework de logging vous offre 2 moyens de configurer votre instance de Logger :**
+**Le Framework de logging vous offre deux moyens de configurer votre instance de Logger :**
 - **Soit directement à travers votre code source**
 - **Soit à travers le fichier de configuration "logging.properties" que vous pouvez configurer selon vos besoins**
 
@@ -31,7 +31,7 @@ public class Test {
 
 	public static void main(String[] args) {
 		//Instance du Logger
-		Logger logger = new Logger(Test.class);
+		Logger logger = LoggerFactory.getLogger(Test.class);
 		//Configuration du logger à travers le code source
 		logger.setLevel(Level.DEBUG);
 		//logger.setFormatter(new Formatter());
@@ -87,13 +87,13 @@ logger.formatter = Formatter, DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEV
 
 _Regardez la partie "2. Personnaliser son formateur" pour avoir plus d'informations sur la conception de votre propre pattern._
 
-**4)** Renseignez le nombre de cibles de votre logger comme ci-dessous (ici, par exemple, on va crée 3 cibles différentes)
+**4)** Renseignez le nombre de cibles de votre logger comme ci-dessous (par exemple, ici, on va crée 3 cibles différentes)
 
 ```java
 logger.handlers.count = 3
 ```
 
-**5)** Configuration des cibles de sorties de votre logger (ici, par exemple, on va crée 3 cibles différentes)
+**5)** Configuration des cibles de sorties de votre logger (par exemple, ici, on va crée 3 cibles différentes)
 
 **ATTENTION** : Nommez les cibles dans l'ordre croissant en partant de 1 (comme ci-dessous)
 
@@ -113,7 +113,7 @@ public class Test {
 
 	public static void main(String[] args) {
 		//Instance du Logger
-		Logger logger = new Logger(Test.class);
+		Logger logger = LoggerFactory.getLogger(Test.class);
 		
 		//Test du logger
 		logger.debug("Test log ESIEA : DEBUG");
@@ -126,7 +126,7 @@ public class Test {
 
 # 2. Personnaliser son formateur
 
-La classe Formatter possède 2 constructeurs : 
+La classe Formatter possède deux constructeurs : 
 - Un constructeur par défaut avec lequel vous n'avez aucune main pour configurer le pattern (un pattern par défaut est utilisé)
 - Un constructeur avec lequel vous pouvez lui donné en paramètre un pattern personnalisé
 
