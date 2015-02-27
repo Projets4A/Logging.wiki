@@ -1,4 +1,4 @@
-**Vous devez absolument compléter les 2 étapes qui vont suivre pour que le Framework de logging fonctionne parfaitement.**
+**Vous devez absolument compléter les deux étapes qui vont suivre pour que le Framework de logging fonctionne parfaitement.**
 
 # 1. Etape 1 : Installation du *.jar
 
