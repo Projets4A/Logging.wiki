@@ -126,9 +126,9 @@ public class Test {
 
 # 2. Personnaliser son formateur
 
-La classe Formatter possède deux constructeurs : 
-- Un constructeur par défaut avec lequel vous n'avez aucune main pour configurer le pattern (un pattern par défaut est utilisé)
-- Un constructeur avec lequel vous pouvez lui donné en paramètre un pattern personnalisé
+**La classe Formatter possède deux constructeurs :**
+- **Un constructeur par défaut avec lequel vous n'avez aucune main pour configurer le pattern (un pattern par défaut est utilisé)**
+- **Un constructeur avec lequel vous pouvez lui donné en paramètre un pattern personnalisé**
 
 Voici les attributs qui peuvent être utilisés dans votre pattern : 
 
