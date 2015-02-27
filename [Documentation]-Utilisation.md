@@ -1,8 +1,8 @@
+# 1. Configuration de votre instance de Logger
+
 **Le Framework de logging vous offre deux moyens de configurer votre instance de Logger :**
 - **Soit directement à travers votre code source**
 - **Soit à travers le fichier de configuration "logging.properties" que vous pouvez configurer selon vos besoins**
-
-# 1. Configuration de votre instance de Logger
 
 ## 1.1. Configuration à travers votre code source
 
