@@ -1,7 +1,7 @@
 **Vous devez absolument compléter les deux étapes qui vont suivre pour que le Framework de logging fonctionne parfaitement.**
 
 **Pré-requis** : 
-- Une version du JDK utilisée >= **JavaSE-1.7**
+- Une version du JDK utilisée supérieure ou égale à **JavaSE-1.7**
 - Une version assez récente de l'IDE **Eclipse**.
 
 # 1. Etape 1 : Installation du *.jar
