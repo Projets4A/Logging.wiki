@@ -149,9 +149,9 @@ Voici les attributs qui peuvent être utilisés dans votre pattern :
 Voici plusieurs exemples pour configurer votre formateur aussi bien à travers votre code source qu'à travers votre fichier de configuration : 
 
 ```java
-"DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
+Ex 1. "DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
 
-"[LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
+Ex 2. "[LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
 
-"%(acstime)% - %(loggerName)% - %(levelName)% - %(message)%"
+Ex 3. "%(acstime)% - %(loggerName)% - %(levelName)% - %(message)%"
 ```
