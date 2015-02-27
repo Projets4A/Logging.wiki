@@ -18,7 +18,7 @@
 
 **2)** Maintenant, vous pouvez commencer à configurer votre instance de Logger et la tester comme sur l'exemple ci-après : 
 
-_La taille que vous spécifiez dans le constructeur de la classe **RotatingFileHandler** doit être en octets._
+_La taille que vous spécifiez dans le constructeur de la classe **RotatingFileHandler** doit être en **octets**._
 
 ```java
 import fr.esiea.logging.FileHandler;
@@ -100,7 +100,7 @@ logger.handlers.count = 3
 
 **ATTENTION** : Nommez les cibles dans l'ordre croissant en partant de 1 (comme ci-dessous)
 
-_La taille que vous spécifiez dans le constructeur de la classe **RotatingFileHandler** doit être en octets._
+_La taille que vous spécifiez dans le constructeur de la classe **RotatingFileHandler** doit être en **octets**._
 
 ```java
 logger.handler1 = StreamHandler
