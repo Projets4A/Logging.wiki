@@ -30,6 +30,4 @@ _(Ici la classe LoggerFactory n'apparaît pas pour simplifier la présentation)_
 
 Voici le diagramme de séquences montrant les interactions entre les différents objets lorsque le développeur utilise les fonctions "debug()", "info()" et "error()" de la classe Logger : 
 
-_(Ici la classe LoggerFactory n'apparaît pas pour simplifier la présentation)_
-
 ![Diagramme de séquences 3](https://github.com/Projets4A/Images/blob/master/Images/seqDiagr3.png)
