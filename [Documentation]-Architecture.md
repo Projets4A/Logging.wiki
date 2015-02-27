@@ -1,4 +1,4 @@
-**Voici différents diagrammes UML explicitants l'architecture du Framework de logging.**
+**Voici différents diagrammes UML explicitant l'architecture du Framework de logging.**
 
 # 1. Diagramme de classe
 
