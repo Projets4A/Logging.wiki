@@ -18,7 +18,7 @@
 # 2. Etape 2 : Installation du fichier "logging.properties"
 
 - Téléchargez le fichier "**logging.properties**" ici : https://github.com/Projets4A/Logging/releases/
-- Placez le fichier téléchargé dans votre projet
+- Placez le fichier téléchargé à la racine de votre projet
 
 
 Voilà ! Vous avez terminé l'installation du Framework dans votre projet... Bravo ;)
