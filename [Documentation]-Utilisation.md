@@ -96,7 +96,7 @@ _Regardez la partie "2. Personnaliser son formateur" pour avoir plus d'informati
 logger.handlers.count = 3
 ```
 
-**5)** Configuration des cibles de sorties de votre logger (par exemple, ici, on va crée 3 cibles différentes)
+**5)** Configuration des cibles de sorties de votre logger
 
 **ATTENTION** : Nommez les cibles dans l'ordre croissant en partant de 1 (comme ci-dessous)
 
