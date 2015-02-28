@@ -150,7 +150,7 @@ Voici les attributs qui peuvent être utilisés dans votre pattern :
 -------------------------------------------------------------------------------------------------------------
 ```
 
-Voici plusieurs exemples pour configurer votre formateur aussi bien à travers votre code source qu'à travers votre fichier de configuration : 
+Voici plusieurs exemples de patterns pour configurer votre formateur aussi bien à travers votre code source, qu'à travers votre fichier de configuration : 
 
 ```java
 Ex 1. "DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
