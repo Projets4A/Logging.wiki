@@ -76,7 +76,7 @@ public class Test {
 
 **3)** Configurez le formateur des messages du logger
 
-Le formateur ci-dessous est un formateur par défaut qui utilise le pattern -> "DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
+Le formateur ci-dessous est un formateur par défaut qui utilise le pattern => "DATE=%(acstime)% - [LOGGER_NAME=%(loggerName)% LEVEL_NUM=%(levelNum)% LEVEL_NAME=%(levelName)% MESSAGE= %(message)%]"
 
 ```java
 logger.formatter = Formatter
